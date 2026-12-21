@@ -2,6 +2,8 @@
 
 Memorial website with the funeral programmes.
 
+Designed by Anaboh Graphix @ cenatt.
+
 Live site: https://naphymoro.github.io/minnan/
 
 - Monday 28th December 2026 - body collection, homecoming and overnight vigil (Migori District Referral Hospital to Anjego, Family Home)
