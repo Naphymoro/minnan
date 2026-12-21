@@ -15,3 +15,7 @@ Live site: https://naphymoro.github.io/minnan/
 - `assets/img/` - photographs
 
 QR codes on the printed sheet open https://naphymoro.github.io/minnan/#day1 and https://naphymoro.github.io/minnan/#day2, so they keep working when the PDFs here are updated.
+
+## Publishing
+
+GitHub Pages serves the site from the `gh-pages` branch. Edit `main` only: the workflow in `.github/workflows/publish.yml` copies `main` to `gh-pages` on every push.
