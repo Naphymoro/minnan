@@ -21,3 +21,16 @@ QR codes on the printed sheet open https://naphymoro.github.io/minnan/#day1 and 
 ## Publishing
 
 GitHub Pages serves the site from the `gh-pages` branch. Edit `main` only: the workflow in `.github/workflows/publish.yml` copies `main` to `gh-pages` on every push.
+
+## Security and privacy
+
+- Everything is served from this repository: no third-party scripts, fonts, trackers or analytics. Fonts are self-hosted (SIL Open Font License, see `assets/fonts/`).
+- A strict Content Security Policy only allows scripts, styles, images and fonts from this site, and blocks forms, plug-ins, frames and outside connections.
+- Links pass no referrer to other sites, and the page refuses to run inside another site's frame.
+- The site has no forms, logins or stored visitor data. The "light a candle" choice is kept only in the visitor's own browser.
+
+## Links
+
+- Full page: https://naphymoro.github.io/minnan/
+- 28 December only: https://naphymoro.github.io/minnan/#day1
+- 29 December only: https://naphymoro.github.io/minnan/#day2
