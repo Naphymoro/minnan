@@ -8,7 +8,7 @@
   };
   var PHOTOS = [
     ["portrait","Forever graceful"],["smile","That smile"],["gate","Hands raised in praise"],
-    ["joy","Full of joy"],["veranda","At home on the veranda"],["red","Elegant in red"],
+    ["joy","Full of joy"],["veranda","At home on the veranda","veranda_face"],["red","Elegant in red"],
     ["cardigan","Quiet strength"],["yellow","Mama"]
   ];
   var $ = function(s){return document.querySelector(s)};
@@ -84,7 +84,7 @@
   /* gallery spotlight */
   var frame=$("#frame"), comb=$("#comb"), gAt=0, gPlay=!still, gTimer=null, gVisible=false;
   frame.insertAdjacentHTML("afterbegin",PHOTOS.map(function(p,i){return '<img src="assets/img/'+p[0]+'.jpg" alt="'+p[1]+'" loading="'+(i<2?"eager":"lazy")+'">'}).join(""));
-  comb.innerHTML=PHOTOS.map(function(p,i){return '<button type="button" role="listitem" data-g="'+i+'" aria-label="Show photo: '+p[1]+'"><img loading="lazy" src="assets/img/'+p[0]+'.jpg" alt=""></button>'}).join("");
+  comb.innerHTML=PHOTOS.map(function(p,i){return '<button type="button" role="listitem" data-g="'+i+'" aria-label="Show photo: '+p[1]+'"><img loading="lazy" src="assets/img/'+(p[2]||p[0])+'.jpg" alt=""></button>'}).join("");
   $("#gTot").textContent="/ "+String(PHOTOS.length).padStart(2,"0");
   function gShow(i){
     gAt=(i+PHOTOS.length)%PHOTOS.length;
