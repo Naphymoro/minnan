@@ -348,3 +348,8 @@ body.focus .bar nav a[data-nav]{opacity:.7}
 @media (max-width:360px){.tabbar a{font-size:10px}.sched li.item{grid-template-columns:84px 1fr}}
 
 .bar nav a[aria-current="page"]{background:rgba(156,203,255,.18);color:#fff}
+
+.budget-link{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid rgba(156,203,255,.45);color:#fff;text-decoration:none;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;flex:none;margin-left:6px}
+.budget-link svg{width:15px;height:15px}
+.budget-link:hover{background:rgba(156,203,255,.16)}
+@media (max-width:700px){.bar{justify-content:space-between}.budget-link{min-height:40px;padding:0 12px}}
