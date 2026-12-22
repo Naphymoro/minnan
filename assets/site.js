@@ -9,7 +9,7 @@
   var PHOTOS = [
     ["portrait","Forever graceful"],["smile","That smile"],["gate","Hands raised in praise"],
     ["joy","Full of joy"],["veranda","At home on the veranda","veranda_face"],["red","Elegant in red"],
-    ["cardigan","Quiet strength"],["yellow","Mama"]
+    ["radiant","Radiant"],["yellow","Mama"]
   ];
   var $ = function(s){return document.querySelector(s)};
   var toast = function(t){var e=$("#toast");e.textContent=t;e.classList.add("on");setTimeout(function(){
